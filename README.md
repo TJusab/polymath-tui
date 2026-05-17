@@ -2,6 +2,8 @@
 
 Terminal User Interface (TUI) for tracking quarterly metrics. Built entirely in Rust using `ratatui`.
 
+<img width="2880" height="1800" alt="Screen Recording 2026-05-16 at 9 56 37 PM(1)" src="https://github.com/user-attachments/assets/8d569e6b-56db-418a-954b-9fca053d5bf3" />
+
 ## Getting Started
 
 ### Prerequisites
