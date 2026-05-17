@@ -1,0 +1,67 @@
+quarter:
+  name: "Q2 2026"
+  title: "Season of Balance"
+  theme: "Building Consistent Habits & Creative Growth"
+  start: "2026-04-01"
+  end: "2026-06-30"
+
+pillars:
+  - name: "Career Goals"
+    icon: "💼"
+    color: "Blue"
+    progress: 65
+    target: "Complete advanced professional certification"
+    focus: "Time management and core project planning"
+    weekly_habit: "Spend 3 hours studying course material"
+    milestone: "Pass the mid-term practice evaluations"
+    note: "Keep making steady progress on the weekly modules."
+
+  - name: "Creative Arts"
+    icon: "🎨"
+    color: "Cyan"
+    progress: 44
+    target: "Fill sketchbook half full with new designs"
+    focus: "Exploring color palettes and shading techniques"
+    weekly_habit: "Complete 2 dedicated sketching sessions"
+    milestone: "Finish 15 detailed landscape studies"
+    note: "Enjoying the process; practicing dynamic lighting."
+
+  - name: "Language Study"
+    icon: "🗣️"
+    color: "Yellow"
+    progress: 40
+    target: "Master basic conversational phrases"
+    focus: "Vocabulary building and sentence structure"
+    weekly_habit: "Practice for 20 minutes every morning"
+    milestone: "Learn 300 essential everyday words"
+    note: "Starting to understand short audio clips without subtitles."
+
+  - name: "Health & Fitness"
+    icon: "🏃"
+    color: "Red"
+    progress: 55
+    target: "Improve overall stamina and mobility"
+    focus: "Consistent routine and proper technique"
+    weekly_habit: "Attend 2 structured workout classes"
+    milestone: "Complete a full month of consistent sessions"
+    note: "Energy levels are noticeably higher throughout the day."
+
+  - name: "Home & Focus"
+    icon: "🏡"
+    color: "Green"
+    progress: 35
+    target: "Organize and declutter the living workspace"
+    focus: "Creating a minimalist and intentional environment"
+    weekly_habit: "Spend 30 minutes organizing every Saturday"
+    milestone: "Completely sort through and clean the main storage areas"
+    note: "A clean space is making it much easier to focus."
+
+  - name: "Reading Habits"
+    icon: "📚"
+    color: "Magenta"
+    progress: 50
+    target: "Read 6 books across different genres"
+    focus: "Active reading and taking brief reflections"
+    weekly_habit: "Read 15 pages every single evening"
+    milestone: "Finish 3 non-fiction books by mid-quarter"
+    note: "Finding it helpful to read right before going to sleep."
